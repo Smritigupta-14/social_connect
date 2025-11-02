@@ -21,3 +21,18 @@ class Database {
     }
 }
 ?>
+<?php
+class Student{
+    private $name;
+    
+    public function __construct(){
+
+    }
+
+    public function getConnect($a, $b){
+        
+    }
+}
+
+
+?>
